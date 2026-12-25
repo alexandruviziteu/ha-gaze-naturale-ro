@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Natural gas Romania",
+        "description": "Local calculation from the indexes you enter. It does not connect to any supplier and needs no account. Find the price and VAT on your bill; you can change them any time in Configure.",
+        "data": {
+          "name": "Name (e.g. Home)",
+          "price": "Price without VAT (RON/kWh)",
+          "vat": "VAT (%)"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options",
+        "menu_options": {
+          "general": "VAT and self-reading window",
+          "add_price": "Add or change a price period",
+          "remove_price": "Remove prices"
+        }
+      },
+      "general": {
+        "title": "VAT and self-reading",
+        "description": "The self-reading window is between the two days of the month (inclusive). If the end is before the start, the window wraps over the end of the month.",
+        "data": {
+          "vat": "VAT (%)",
+          "window_start": "First self-reading day",
+          "window_end": "Last self-reading day"
+        }
+      },
+      "add_price": {
+        "title": "Price period",
+        "description": "The price without VAT applies from the chosen date until the next row. An existing date gets its price changed. Days before the first row use the first row.",
+        "data": {
+          "from": "Valid from",
+          "price": "Price without VAT (RON/kWh)"
+        }
+      },
+      "remove_price": {
+        "title": "Remove prices",
+        "description": "Pick the rows to remove. At least one must remain.",
+        "data": {
+          "prices": "Prices"
+        }
+      }
+    },
+    "error": {
+      "last_price": "At least one price must remain."
+    }
+  },
+  "entity": {
+    "number": {
+      "old_index": {
+        "name": "Old index"
+      },
+      "new_index": {
+        "name": "New index"
+      },
+      "pcs": {
+        "name": "Calorific value (GCV)"
+      }
+    },
+    "date": {
+      "old_date": {
+        "name": "Old index date"
+      },
+      "new_date": {
+        "name": "New index date"
+      }
+    },
+    "button": {
+      "close_period": {
+        "name": "Close period"
+      }
+    },
+    "binary_sensor": {
+      "reading_window": {
+        "name": "Self-reading open"
+      }
+    },
+    "sensor": {
+      "consumption_m3": {
+        "name": "Consumption (m³)"
+      },
+      "consumption_kwh": {
+        "name": "Consumption (kWh)"
+      },
+      "cost_ex_vat": {
+        "name": "Estimated cost without VAT"
+      },
+      "cost_inc_vat": {
+        "name": "Estimated cost with VAT"
+      },
+      "avg_price": {
+        "name": "Average price without VAT"
+      },
+      "days": {
+        "name": "Days in period"
+      }
+    }
+  },
+  "exceptions": {
+    "nothing_to_close": {
+      "message": "Fill in the new index and its date before closing the period."
+    }
+  }
+}

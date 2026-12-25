@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Gaze naturale România",
+        "description": "Calcul local din indexurile introduse de tine. Nu se conectează la niciun furnizor și nu cere cont. Prețul și TVA le găsești pe factură; le poți schimba oricând din Configurare.",
+        "data": {
+          "name": "Nume (ex. Casa)",
+          "price": "Preț fără TVA (lei/kWh)",
+          "vat": "TVA (%)"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opțiuni",
+        "menu_options": {
+          "general": "TVA și fereastra de autocitire",
+          "add_price": "Adaugă sau schimbă un preț pe perioadă",
+          "remove_price": "Șterge prețuri"
+        }
+      },
+      "general": {
+        "title": "TVA și autocitire",
+        "description": "Fereastra de autocitire e între cele două zile din lună (inclusiv). Dacă sfârșitul e înaintea începutului, fereastra trece peste sfârșit de lună.",
+        "data": {
+          "vat": "TVA (%)",
+          "window_start": "Prima zi de autocitire",
+          "window_end": "Ultima zi de autocitire"
+        }
+      },
+      "add_price": {
+        "title": "Preț pe perioadă",
+        "description": "Prețul fără TVA se aplică de la data aleasă până la următorul rând. O dată existentă își schimbă prețul. Zilele dinainte de primul rând folosesc primul rând.",
+        "data": {
+          "from": "Valabil de la",
+          "price": "Preț fără TVA (lei/kWh)"
+        }
+      },
+      "remove_price": {
+        "title": "Șterge prețuri",
+        "description": "Alege rândurile de șters. Trebuie să rămână cel puțin unul.",
+        "data": {
+          "prices": "Prețuri"
+        }
+      }
+    },
+    "error": {
+      "last_price": "Trebuie să rămână cel puțin un preț."
+    }
+  },
+  "entity": {
+    "number": {
+      "old_index": {
+        "name": "Index vechi"
+      },
+      "new_index": {
+        "name": "Index nou"
+      },
+      "pcs": {
+        "name": "Putere calorifică (PCS)"
+      }
+    },
+    "date": {
+      "old_date": {
+        "name": "Data indexului vechi"
+      },
+      "new_date": {
+        "name": "Data indexului nou"
+      }
+    },
+    "button": {
+      "close_period": {
+        "name": "Închide perioada"
+      }
+    },
+    "binary_sensor": {
+      "reading_window": {
+        "name": "Autocitire deschisă"
+      }
+    },
+    "sensor": {
+      "consumption_m3": {
+        "name": "Consum (m³)"
+      },
+      "consumption_kwh": {
+        "name": "Consum (kWh)"
+      },
+      "cost_ex_vat": {
+        "name": "Cost estimat fără TVA"
+      },
+      "cost_inc_vat": {
+        "name": "Cost estimat cu TVA"
+      },
+      "avg_price": {
+        "name": "Preț mediu fără TVA"
+      },
+      "days": {
+        "name": "Zile în perioadă"
+      }
+    }
+  },
+  "exceptions": {
+    "nothing_to_close": {
+      "message": "Completează indexul nou și data lui înainte să închizi perioada."
+    }
+  }
+}
