@@ -1,0 +1,86 @@
+# Autoevaluare Integration Quality Scale (țintă: Bronze, spre Silver).
+# Informativ pentru integrări custom; starea o confirmă Vlad.
+rules:
+  # Bronze
+  action-setup:
+    status: exempt
+    comment: Fără acțiuni proprii; butonul „Închide perioada” este o entitate.
+  appropriate-polling:
+    status: exempt
+    comment: Fără polling (calculată local, update_interval=None).
+  brands:
+    status: done
+    comment: Iconița originală în custom_components/gaze_naturale_ro/brand/ (icon.png și icon@2x.png).
+  common-modules:
+    status: done
+    comment: coordinator.py, entity.py, calc.py (calcul pur, fără HA).
+  config-flow:
+    status: done
+  config-flow-test-coverage:
+    status: done
+    comment: config_flow.py acoperit 100% (tests/test_config_flow.py).
+  dependency-transparency:
+    status: exempt
+    comment: Fără dependențe externe (requirements goale).
+  docs-actions:
+    status: exempt
+    comment: Fără acțiuni proprii.
+  docs-high-level-description:
+    status: done
+    comment: README.
+  docs-installation-instructions:
+    status: done
+    comment: README.
+  docs-removal-instructions:
+    status: done
+    comment: README.
+  entity-event-setup:
+    status: done
+    comment: Entitățile se actualizează prin coordinator; senzorul „Autocitire deschisă” se reevaluează la miezul nopții prin async_track_time_change, eliberat la descărcare.
+  entity-unique-id:
+    status: done
+    comment: "{entry_id}_{cheie}."
+  has-entity-name:
+    status: done
+  runtime-data:
+    status: done
+  test-before-configure:
+    status: exempt
+    comment: Nu există conexiune de testat.
+  test-before-setup:
+    status: exempt
+    comment: Nu există conexiune de testat; datele salvate corupte revin la valorile implicite.
+  unique-config-entry:
+    status: exempt
+    comment: Sunt permise mai multe intrări (mai multe contoare), fără identificator extern.
+  # Silver
+  action-exceptions:
+    status: done
+    comment: Butonul ridică ServiceValidationError când lipsesc indexul nou sau data.
+  config-entry-unloading:
+    status: done
+    comment: async_unload_platforms; valorile se scriu imediat la descărcare.
+  docs-configuration-parameters:
+    status: done
+    comment: README, Configurare.
+  docs-installation-parameters:
+    status: done
+    comment: README, Configurare.
+  entity-unavailable:
+    status: exempt
+    comment: Calcul local; fără sursă externă care să devină indisponibilă. Valorile lipsă sau invalide dau „necunoscut”.
+  integration-owner:
+    status: done
+    comment: codeowners în manifest.
+  log-when-unavailable:
+    status: exempt
+    comment: Fără sursă externă.
+  parallel-updates:
+    status: done
+    comment: PARALLEL_UPDATES = 0 în platforme.
+  reauthentication-flow:
+    status: exempt
+    comment: Fără autentificare.
+  test-coverage:
+    status: done
+    comment: 99% în rularea locală (50 de teste); confirmă Vlad.

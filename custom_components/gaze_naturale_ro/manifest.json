@@ -1,0 +1,14 @@
+{
+  "domain": "gaze_naturale_ro",
+  "name": "Gaze naturale România",
+  "codeowners": [
+    "@alexandruviziteu"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/alexandruviziteu/ha-gaze-naturale-ro",
+  "integration_type": "helper",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/alexandruviziteu/ha-gaze-naturale-ro/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
